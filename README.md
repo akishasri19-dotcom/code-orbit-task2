@@ -1,1 +1,3 @@
-# code-orbit-task2
+# CodeOrbit_TicTacToe
+
+Run: python tictactoe.py
